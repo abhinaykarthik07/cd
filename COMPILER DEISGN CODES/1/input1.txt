@@ -1,0 +1,7 @@
+main()
+{
+int a
+float b
+double c
+long d
+}
